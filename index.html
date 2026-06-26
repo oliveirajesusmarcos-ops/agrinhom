@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agro Supremo Game Quest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <strong>Agro Supremo Game Quest</strong>
+      <div>
+        <a href="#sobre">Sobre</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#quiz">Quiz</a>
+      </div>
+    </nav>
+    <section class="hero-content">
+      <p class="tag">Agro forte • Futuro sustentável • Equilíbrio ambiental</p>
+      <h1>Agro Supremo Game Quest</h1>
+      <p>Site estilo jogo com missões, ranking, quiz, conquistas e tema agro sustentável. Une produção, tecnologia, responsabilidade ambiental e valorização do campo.</p>
+      <button onclick="scrollToSection('solucoes')">Explorar projeto</button>
+    </section>
+  </header>
+
+  <main>
+    <section id="sobre" class="section reveal">
+      <h2>O grande desafio</h2>
+      <p>Produzir alimentos é essencial para a sociedade, mas isso precisa acontecer com cuidado com o solo, a água, as florestas e as comunidades. O agro sustentável busca aumentar a produtividade sem destruir os recursos naturais que garantem o futuro.</p>
+      <div class="grid stats">
+        <article><span data-count="85">0</span><p>Ideias sustentáveis</p></article>
+        <article><span data-count="40">0</span><p>Menos desperdício</p></article>
+        <article><span data-count="100">0</span><p>Compromisso com o futuro</p></article>
+      </div>
+    </section>
+
+    <section id="solucoes" class="section reveal">
+      <h2>Soluções do agro do futuro</h2>
+      <div class="grid cards">
+        <article><h3>Drones e sensores</h3><p>Ajudam a monitorar plantações, identificar problemas e aplicar recursos somente onde precisa.</p></article>
+        <article><h3>Irrigação inteligente</h3><p>Economiza água usando dados do clima e da umidade do solo para evitar desperdício.</p></article>
+        <article><h3>Energia limpa</h3><p>Placas solares e biodigestores podem diminuir custos e reduzir impactos ambientais.</p></article>
+        <article><h3>Preservação</h3><p>Áreas verdes, matas ciliares e cuidado com nascentes ajudam a manter o equilíbrio ecológico.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal timeline">
+      <h2>Caminho para um futuro melhor</h2>
+      <div><b>1.</b> Planejar a produção com responsabilidade.</div>
+      <div><b>2.</b> Usar tecnologia para evitar desperdícios.</div>
+      <div><b>3.</b> Proteger o solo, a água e a biodiversidade.</div>
+      <div><b>4.</b> Aproximar campo e cidade com educação ambiental.</div>
+    </section>
+
+    <section id="quiz" class="section reveal quiz-box">
+      <h2>Quiz Agro Sustentável</h2>
+      <p id="pergunta">Clique para iniciar o quiz.</p>
+      <div id="opcoes"></div>
+      <button onclick="iniciarQuiz()">Começar / Reiniciar</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto escolar sobre Agro Forte e Futuro Sustentável.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
